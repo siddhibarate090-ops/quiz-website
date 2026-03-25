@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+    <h3 id="timer">Time: 20</h3>
+    <h2 id="question"></h2>
+
+    <div class="options">
+        <button onclick="checkAnswer(0)" id="opt0"></button>
+        <button onclick="checkAnswer(1)" id="opt1"></button>
+        <button onclick="checkAnswer(2)" id="opt2"></button>
+        <button onclick="checkAnswer(3)" id="opt3"></button>
+        
+    </div>
+
+    <p id="result"></p>
+    <button onclick="nextQuestion()">Next</button>
+
+    <h3 id="score"></h3>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
